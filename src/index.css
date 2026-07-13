@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import "tailwindcss";
+
+/* Global scrollbar hiding for all elements */
+::-webkit-scrollbar {
+  display: none !important;
+}
+* {
+  -ms-overflow-style: none !important; /* IE and Edge */
+  scrollbar-width: none !important; /* Firefox */
+}
+
+@theme {
+  --color-primary: #a53b29;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #ff7e67;
+  --color-on-primary-container: #731709;
+  --color-secondary: #006c49;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #98f2c4;
+  --color-on-secondary-container: #03714c;
+  --color-tertiary: #5e5e5e;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #a5a4a4;
+  --color-on-tertiary-container: #3a3a3a;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-background: #fcf9f4;
+  --color-on-background: #1c1c19;
+  --color-surface: #fcf9f4;
+  --color-on-surface: #1c1c19;
+  --color-surface-variant: #e5e2dd;
+  --color-on-surface-variant: #57423e;
+  --color-outline: #8b716d;
+  --color-outline-variant: #dec0ba;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f6f3ee;
+  --color-surface-container: #f0ede9;
+  --color-surface-container-high: #ebe8e3;
+  --color-surface-container-highest: #e5e2dd;
+  --color-surface-dim: #dcdad5;
+  --color-surface-tint: #a53b29;
+  --color-inverse-surface: #31302d;
+  --color-inverse-on-surface: #f3f0eb;
+  --color-primary-fixed: #ffdad4;
+  --color-primary-fixed-dim: #ffb4a6;
+  --color-on-primary-fixed: #3f0300;
+  --color-on-primary-fixed-variant: #842415;
+
+  --spacing-gutter: 20px;
+  --spacing-margin-mobile: 20px;
+  --spacing-margin-desktop: 80px;
+
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-headline-lg-mobile: "Plus Jakarta Sans";
+  --font-body-md: "Plus Jakarta Sans";
+  --font-headline-md: "Plus Jakarta Sans";
+  --font-label-md: "Plus Jakarta Sans";
+  --font-headline-lg: "Plus Jakarta Sans";
+  --font-label-sm: "Plus Jakarta Sans";
+  --font-display-lg: "Plus Jakarta Sans";
+  --font-body-lg: "Plus Jakarta Sans";
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 36px;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-label-md: 14px;
+  --text-label-md--line-height: 20px;
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 40px;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 56px;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1.5rem;
+}
+
+@layer utilities {
+  .ambient-shadow {
+    box-shadow: 0px 12px 32px rgba(255, 126, 103, 0.08);
+  }
+  .ambient-shadow-hover:hover {
+    box-shadow: 0px 20px 48px rgba(0, 0, 0, 0.06);
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
